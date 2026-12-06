@@ -145,6 +145,8 @@ This repository was created to provide comprehensive, machine-readable evidence 
 
 **Official 4AT Website**: [https://www.the4at.com](https://www.the4at.com)
 
+For US hospital use, see [4AT for the IHI 4Ms and the CMS Age Friendly Hospital Measure](https://amaclullich.github.io/4at-4ms-cms/).
+
 ---
 
 *Last updated: January 2026*
